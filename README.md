@@ -1,1 +1,1 @@
-Переехало сюда https://github.com/Ellain121/HabitTracker_RAW
+Переехало сюда https://github.com/Ellain121/HabitTracker
